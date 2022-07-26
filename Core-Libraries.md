@@ -13,6 +13,7 @@ Documentation of the core libraries is to be found on [this page](https://github
 |SleepModeXMC4700                  | <ul><li>XMC4700 Relax Kit</li> | Simple Sleep Mode for XMC4700 Relax Kit V1 demonstrates the use of an alarm to wake up an XMC4700 from sleep mode.LED2 will blink fast on active mode. If CCU4 is ON in sleep mode, LED2 will blink slower (because of slower clock) while in sleep mode.If CCU is OFF in sleep mode, LED2 will stop blinking, until device wakes up.
 |StackMemoryMeasurement            | <ul><li>XMC1100 XMC 2GO</li> <li>XMC1100 Boot Kit</li> <li>XMC1100 H-Bridge 2GO</li> <li>XMC1300 Boot Kit</li> <li>XMC4400 Platform 2Go</li>  <li>XMC4700 Relax Kit</li></ul>| Simple example to check stack memory during run time for XMC devices which demonstrates the ability to check on free stack memory
 
+
 ## DMA
 
 ### Examples Supported
@@ -30,12 +31,14 @@ Documentation of the core libraries is to be found on [this page](https://github
 |AlarmRTC                         | <ul><li>XMC4700 Relax Kit</li> |  Demonstrates how to set an RTC alarm for the XMC4700 Relax Kit V1|
 |SimpleRTC                        | <ul><li>XMC4700 Relax Kit</li> |  Demonstrates the use of the RTC library for the XMC4700|
 
+
 ## SPI Library
 
 ### Examples Supported
 | Example          | Boards  | Description |
 | :-:   | :-:      |:-:
 |SPI_MOSI_to_MISO_SameDevice      | <ul><li>XMC1100 XMC 2GO</li> <li>XMC1100 Boot Kit</li> <li>XMC1100 H-Bridge 2GO</li> <li>XMC1300 Boot Kit</li> <li>XMC4400 Platform 2Go</li>  <li>XMC4700 Relax Kit</li></ul> | SPI example which communicates between the MOSI and MISO pin of the same board. Connect the MOSI pin to the MOSI pin as hardware setup.|
+
 
 ## Wire Library
 
@@ -52,8 +55,10 @@ Documentation of the core libraries is to be found on [this page](https://github
 
 This library has been tested with the IM69D130 Microphone Shield2Go with both XMC4700 Relax Kit and XMC1100 XMC2Go. Please refer to the [README.md](https://github.com/Infineon/XMC-for-Arduino/blob/master/arm/libraries/I2S/README.md) of the I2S library for pin connections.
 
+
 ### Limitations
 With XMC 2Go (possibly also with other XMC1000 family devices), you might easily overflow the I2S buffer and you should try to reduce the I2S sampling rate if so.
+
 
 ## OneWire Library
 Library for One wire protocol. It could be used to access 1-wire temperature sensors, memory and other chips.
