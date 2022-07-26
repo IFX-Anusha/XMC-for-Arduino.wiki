@@ -6,8 +6,8 @@ Documentation of the core libraries is to be found on [this page](https://github
 ### Examples Supported
 
 | Example          | Boards  | Description |
-| :-:    | :-:       | :-:
-|  DieTemperatureMeasurement       | <ul><li>XMC1100 XMC 2GO</li>    <li>XMC1100 Boot Kit</li>    <li>XMC1100 H-Bridge 2GO</li>    <li>XMC1300 Boot Kit</li>    <li>XMC4400 Platform 2Go</li>  <li>XMC4700 Relax Kit</li></ul>    |Simple die temperature measurement for XMC devices which demonstrates the measure temperature of die using sensor. |
+| :-:    |    :-:       |  :-:
+|  DieTemperatureMeasurement        | <ul><li>XMC1100 XMC 2GO</li>    <li>XMC1100 Boot Kit</li>    <li>XMC1100 H-Bridge 2GO</li>    <li>XMC1300 Boot Kit</li>    <li>XMC4400 Platform 2Go</li>  <li>XMC4700 Relax Kit</li></ul>    |Simple die temperature measurement for XMC devices which demonstrates the measure temperature of die using sensor. |
 | HeapMemoryMeasurement            | <ul><li>XMC1100 XMC 2GO</li> <li>XMC1100 Boot Kit</li> <li>XMC1100 H-Bridge 2GO</li> <li>XMC1300 Boot Kit</li>  <li>XMC4700 Relax Kit</li></ul> |Simple example to check heap memory during run time for XMC devices which demonstrates the ability to check on free heap memory. |
 |SleepModeXMC1100                  | <ul><li>XMC1100 XMC 2GO</li> <li>XMC1100 Boot Kit</li> <li>XMC1100 H-Bridge 2GO</li> <li>XMC1300 Boot Kit</li>  |Demonstrates the use of an alarm to wake up an xmc1100 from sleep mode. |
 |SleepModeXMC4700                  | <ul><li>XMC4700 Relax Kit</li> | Simple Sleep Mode for XMC4700 Relax Kit V1 demonstrates the use of an alarm to wake up an XMC4700 from sleep mode.LED2 will blink fast on active mode. If CCU4 is ON in sleep mode, LED2 will blink slower (because of slower clock) while in sleep mode.If CCU is OFF in sleep mode, LED2 will stop blinking, until device wakes up.
