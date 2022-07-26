@@ -1,4 +1,4 @@
-* [Home](https://github.com/Infineon/XMC-for-Arduino/wiki)  
+* [Home](https://github.com/IFX-Anusha/XMC-for-Arduino/wiki)  
 * [Issues](https://github.com/Infineon/XMC-for-Arduino/wiki/Issues)
 * [Implementation in Arduino IDE](https://github.com/Infineon/XMC-for-Arduino/wiki/Implementation-in-Arduino-IDE)
   * [Linux 64 bit Flasher to board](https://github.com/Infineon/XMC-for-Arduino/wiki/Linux-64-bit-Flasher-to-board "Getting Segger and XMC-Flasher to work on 64 bit Linux")
