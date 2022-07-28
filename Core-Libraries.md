@@ -18,14 +18,14 @@ Documentation of the core libraries is to be found on [this page](https://github
 ### Examples Supported
 | Example          | Boards  | Description |
 | ---------            | -----------     | --------------
-| DMA_Memory &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| <ul><li>XMC4700 Relax Kit</li> &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;   | Demonstrates how to setup an DMA, to transfer data between two places in memory.|
+| DMA_Memory &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| <ul><li>XMC4700 Relax Kit</li> &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;    | Demonstrates how to setup an DMA, to transfer data between two places in memory.|
 |DMA_UART                         | <ul><li>XMC4700 Relax Kit</li> | Demonstrates how to setup an DMA, to transfer data between two places in memory.|
 
 
 ## RTC Library
 | Example          | Boards  | Description |
 | -----------    | -----------        |------------
-|AlarmRTC     &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | </ul><li>XMC4700 Relax Kit</li>   &nbsp;  &nbsp; &nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;|  Demonstrates how to set an RTC alarm for the XMC4700 Relax Kit V1|
+|AlarmRTC     &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | </ul><li>XMC4700 Relax Kit</li>   &nbsp;  &nbsp; &nbsp;  &nbsp;&nbsp;  &nbsp;|  Demonstrates how to set an RTC alarm for the XMC4700 Relax Kit V1|
 |SimpleRTC | </ul><li>XMC4700 Relax Kit</li> |  Demonstrates the use of the RTC library for the XMC4700|
 
 ## SPI Library
